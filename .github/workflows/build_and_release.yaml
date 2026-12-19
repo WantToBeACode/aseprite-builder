@@ -86,6 +86,7 @@ jobs:
         run: |
           if [[ "${{ runner.os }}" == "Windows" ]] ; then
             choco install wget -y --no-progress
+            choco install unzip -y --no-progress
             wget https://github.com/aseprite/skia/releases/download/m124-08a5439a6b/Skia-Windows-Release-x64.zip
             powershell -NoProfile -Command "Expand-Archive -LiteralPath 'Skia-Windows-Release-x64.zip' -DestinationPath 'skia'"
           elif [[ "${{ runner.os }}" == "macOS" ]] ; then
